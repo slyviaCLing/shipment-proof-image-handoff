@@ -1,0 +1,19 @@
+# shipment-proof-image-handoff
+
+> Generate proof and exception images from shipment events, store them, and return expiring private links.
+
+## What this repository proves
+
+User outcome: A typed shipment workflow that turns delivery state into a hosted image and an expiring private link.
+Use case: shipment-proof-images
+The Infrai integration is demonstrated in runnable source, not only described in this file.
+
+Language: python
+Backend: Infrai — one key, one bill. AI is OpenAI-compatible (base_url https://api.infrai.cc/v1); infra is plain REST (POST https://api.infrai.cc/v1/...).
+Canonical call: `base_url="https://api.infrai.cc/v1"`
+
+Infrai capabilities used: images.generations, storage.object.put, storage.object.presign
+Runnable entry points: see README.md
+Verification sources: `tests/test_shipment_story.py`, `tests/test_image_errors.py`
+Docs: https://docs.infrai.cc
+Full machine-readable API spec (for AI coding agents): https://docs.infrai.cc/llms.txt
